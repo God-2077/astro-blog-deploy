@@ -1,4 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksableの小屋</title><description>生活を記録し、技術を共有するブログ</description><link>https://blog.ksable.top</link><language>ja</language><item><title>つぶやき: 26-11-22</title><link>https://blog.ksable.top/ja/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-22</link><guid isPermaLink="false">ja:ssn/碎碎念-26-11-22</guid><description>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksableの小屋</title><description>生活を記録し、技術を共有するブログ</description><link>https://blog.ksable.top</link><language>ja</language><item><title>碎碎念: 26-11-29</title><link>https://blog.ksable.top/ja/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-29</link><guid isPermaLink="false">ja:ssn/碎碎念-26-11-29</guid><description>忙活了一早上，努力让 GTA6 跑起来，可最后还是以显存溢出崩溃结尾呢 ˃ ˄ ˂̥̥
+内存至少要 32GB、显存要 16GB 呢。不然就算是能过剧情动画了，也会随时崩掉的呢
+感谢 缘云，感谢他提供的网盘给我下资源，♡ ~
+Grand Theft Auto VI</description><pubDate>Sun, 29 Nov 2026 09:32:47 GMT</pubDate><content:encoded>&lt;p&gt;忙活了一早上，努力让 GTA6 跑起来，可最后还是以显存溢出崩溃结尾呢 ˃ ˄ ˂̥̥&lt;/p&gt;
+&lt;p&gt;内存至少要 32GB、显存要 16GB 呢。不然就算是能过剧情动画了，也会随时崩掉的呢&lt;/p&gt;
+&lt;p&gt;感谢 缘云，感谢他提供的网盘给我下资源，♡ ~&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://k-pan.r2.pzyq.dpdns.org/public/daily/2026-11-29/gta6.webp&quot; alt=&quot;Grand Theft Auto VI&quot; loading=&quot;lazy&quot; /&gt;&lt;figcaption&gt;Grand Theft Auto VI&lt;/figcaption&gt;&lt;/figure&gt;</content:encoded><category>category:碎碎念</category><category>tag:s-4</category></item><item><title>つぶやき: 26-11-22</title><link>https://blog.ksable.top/ja/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-22</link><guid isPermaLink="false">ja:ssn/碎碎念-26-11-22</guid><description>
 AIモデル deepseek-flash による翻訳。
 原文言語：Simplified Chinese、翻訳先言語：japanese、翻訳時間：2026-11-22 13:23。
 AI翻訳は参考に限り、内容の完全な正確性を保証できません。原文をご参照ください。</description><pubDate>Sun, 22 Nov 2026 04:26:59 GMT</pubDate><content:encoded>&lt;div&gt;
@@ -1707,14 +1713,4 @@ AI翻訳は参考に限り、内容の完全な正確性を保証できません
 &lt;li&gt;ポーズはWallpaper Engineの内蔵&lt;code&gt;setPaused&lt;/code&gt;イベントによって駆動され、追加の設定は不要&lt;/li&gt;
 &lt;li&gt;ポーズ後も現在のタイマー周期が終わるまで一言とスライドショーを即座に停止しない&lt;/li&gt;
 &lt;li&gt;再開後は自動的にタイマーを再開し、正常に動作し続ける&lt;/li&gt;
-&lt;/ul&gt;</content:encoded><category>category:文章</category></item><item><title>つぶやき 26-06-14</title><link>https://blog.ksable.top/ja/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-06-14</link><guid isPermaLink="false">ja:ssn/碎碎念-26-06-14</guid><description>
-AIモデル deepseek-v4-flash による翻訳。
-原文言語：Simplified Chinese、翻訳先言語：japanese、翻訳時間：2026-06-14 15:28。
-AI翻訳は参考に限り、内容の完全な正確性を保証できません。原文をご参照ください。</description><pubDate>Sun, 14 Jun 2026 05:16:42 GMT</pubDate><content:encoded>&lt;div&gt;
-&lt;p&gt;AIモデル &lt;strong&gt;deepseek-v4-flash&lt;/strong&gt; による翻訳。&lt;/p&gt;
-&lt;p&gt;原文言語：Simplified Chinese、翻訳先言語：japanese、翻訳時間：2026-06-14 15:28&lt;/p&gt;&lt;div&gt;&lt;/div&gt;。&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AI翻訳は参考に限り、内容の完全な正確性を保証できません。原文をご参照ください。&lt;/strong&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;p&gt;昨日だったかな、ブログ更新して、ソースコードと記事内容を2つのリポジトリに分割しました。&lt;/p&gt;
-&lt;p&gt;公開リポジトリ（&lt;a href=&quot;https://github.com/God-2077/astro-blog&quot;&gt;astro-blog&lt;/a&gt;）とプライートリポジ（&lt;a href=&quot;https://github.com/God-2077/astro-blog-content&quot;&gt;astro-blog&lt;/a&gt;）です。自動化フローでブログを構築し、成果物を &lt;a href=&quot;https://github.com/God-2077/astro-blog-deploy&quot;&gt;astro-blog-de&lt;/a&gt; リポジトリにプッシュします。&lt;/p&gt;
-&lt;p&gt;ローカル開発では、まず astro-blog リポジトリをクロし、次に astro-blog-content リポジトリをクローンして、シンボリックリンクでブログ記事などのリソースをマウントしますブログのソースコードと記事コンテンツの分離が完璧に実現できました。&lt;/p&gt;</content:encoded><category>category:碎碎念</category><category>tag:S-5</category></item></channel></rss>
+&lt;/ul&gt;</content:encoded><category>category:文章</category></item></channel></rss>

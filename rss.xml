@@ -1,4 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s 小屋</title><description>一个记录生活，分享技术的博客</description><link>https://blog.ksable.top</link><item><title>碎碎念: 学校教的石山代码</title><link>https://blog.ksable.top/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-22</link><guid isPermaLink="false">ssn/碎碎念-26-11-22</guid><description>一直觉得 “程序设计基础” 老师讲课讲的很差，
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s 小屋</title><description>一个记录生活，分享技术的博客</description><link>https://blog.ksable.top</link><item><title>碎碎念: 26-11-29</title><link>https://blog.ksable.top/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-29</link><guid isPermaLink="false">ssn/碎碎念-26-11-29</guid><description>忙活了一早上，努力让 GTA6 跑起来，可最后还是以显存溢出崩溃结尾呢 ˃ ˄ ˂̥̥
+内存至少要 32GB、显存要 16GB 呢。不然就算是能过剧情动画了，也会随时崩掉的呢
+感谢 缘云，感谢他提供的网盘给我下资源，♡ ~
+Grand Theft Auto VI</description><pubDate>Sun, 29 Nov 2026 09:32:47 GMT</pubDate><content:encoded>&lt;p&gt;忙活了一早上，努力让 GTA6 跑起来，可最后还是以显存溢出崩溃结尾呢 ˃ ˄ ˂̥̥&lt;/p&gt;
+&lt;p&gt;内存至少要 32GB、显存要 16GB 呢。不然就算是能过剧情动画了，也会随时崩掉的呢&lt;/p&gt;
+&lt;p&gt;感谢 缘云，感谢他提供的网盘给我下资源，♡ ~&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://k-pan.r2.pzyq.dpdns.org/public/daily/2026-11-29/gta6.webp&quot; alt=&quot;Grand Theft Auto VI&quot; loading=&quot;lazy&quot; /&gt;&lt;figcaption&gt;Grand Theft Auto VI&lt;/figcaption&gt;&lt;/figure&gt;</content:encoded><category>category:碎碎念</category><category>tag:s-4</category></item><item><title>碎碎念: 学校教的石山代码</title><link>https://blog.ksable.top/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-11-22</link><guid isPermaLink="false">ssn/碎碎念-26-11-22</guid><description>一直觉得 “程序设计基础” 老师讲课讲的很差，
 但今天我要收回那句话，她这哪是差，她教的代码跟坨屎似的
 一上课就给我表演了个俄罗斯套娃嵌套，拿个 if-else 在那套娃
 
@@ -1644,9 +1650,4 @@ Alice In Cradle 好玩，推荐。本文将教你把 Alice In Cradle 的马赛�
 &lt;li&gt;暂停由 Wallpaper Engine 内置 &lt;code&gt;setPaused&lt;/code&gt; 事件驱动，无需额外配置&lt;/li&gt;
 &lt;li&gt;暂停&lt;strong&gt;不会立即中断&lt;/strong&gt;当前计时周期，而是在当次切换完成后停止&lt;/li&gt;
 &lt;li&gt;恢复后自动续上计时器，继续正常运行&lt;/li&gt;
-&lt;/ul&gt;</content:encoded><category>category:文章</category></item><item><title>碎碎念: 26-06-14</title><link>https://blog.ksable.top/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-06-14</link><guid isPermaLink="false">ssn/碎碎念-26-06-14</guid><description>好像是昨天来着，更新了下博客，把源码和文章内容拆成两个仓库了。
-一个公开仓库(astro-blog)，一个私有仓库(astro-blog-content)，通过自动化流程构建博客，构建产物推送到 astro-blog-deploy 仓库。
-本地开发，先克隆 astro-blog 仓库，再克隆</description><pubDate>Sun, 14 Jun 2026 05:16:42 GMT</pubDate><content:encoded>&lt;p&gt;好像是昨天来着，更新了下博客，把源码和文章内容拆成两个仓库了。&lt;/p&gt;
-&lt;p&gt;一个公开仓库(&lt;a href=&quot;https://github.com/God-2077/astro-blog&quot;&gt;astro-blog&lt;/a&gt;)，一个私有仓库(&lt;a href=&quot;https://github.com/God-2077/astro-blog-content&quot;&gt;astro-blog-content&lt;/a&gt;)，通过自动化流程构建博客，构建产物推送到 &lt;a href=&quot;https://github.com/God-2077/astro-blog-deploy&quot;&gt;astro-blog-deploy&lt;/a&gt; 仓库。&lt;/p&gt;
-&lt;p&gt;本地开发，先克隆 astro-blog 仓库，再克隆 astro-blog-content 仓库，用软链接挂载博客文章等资源。&lt;/p&gt;
-&lt;p&gt;完美实现了 博客源码 与 文章内容 的分离。&lt;/p&gt;</content:encoded><category>category:碎碎念</category><category>tag:S-5</category></item></channel></rss>
+&lt;/ul&gt;</content:encoded><category>category:文章</category></item></channel></rss>
