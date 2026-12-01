@@ -1,0 +1,1 @@
+import{u as a}from"./index.Nk4AHmW8.js";import{r as s}from"./index.Ckfn_Npw.js";import{t as e}from"./utils.C9oPkpF3.js";import{$ as n}from"./locale.0A2g0svw.js";function p(){const r=a(n);return{t:s.useCallback((t,o)=>e(r,t,o),[r]),locale:r}}export{p as u};

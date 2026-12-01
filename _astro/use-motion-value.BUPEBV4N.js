@@ -1,0 +1,1 @@
+import{r as t}from"./index.Ckfn_Npw.js";import{c as a,d as u,M as r}from"./proxy.5_AD5umV.js";function i(o){const e=a(()=>u(o)),{isStatic:s}=t.useContext(r);if(s){const[,n]=t.useState(o);t.useEffect(()=>e.on("change",n),[])}return e}export{i as u};
