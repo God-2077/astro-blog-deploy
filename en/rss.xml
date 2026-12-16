@@ -1,4 +1,51 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s Nest</title><description>A blog about life &amp; tech</description><link>https://blog.ksable.top</link><language>en</language><item><title>Posts: 《韭菜的一生》</title><link>https://blog.ksable.top/en/post/post/posts-%E9%9F%AD%E8%8F%9C%E7%9A%84%E4%B8%80%E7%94%9F</link><guid isPermaLink="false">en:post/posts-韭菜的一生</guid><description>《韭菜的一生》
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s Nest</title><description>A blog about life &amp; tech</description><link>https://blog.ksable.top</link><language>en</language><item><title>DeepSeek-V4.1-Flash-1214 的个人体验报告</title><link>https://blog.ksable.top/en/post/note/deepseek-v4-1-flash-1214-%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%91%8A</link><guid isPermaLink="false">en:note/deepseek-v4-1-flash-1214-的个人体验报告</guid><description>个人评价： 能用，智力尚可，能够完成大部分目标明确的开发任务，但在复杂逻辑、细节处理和缺陷修复方面仍有不足。对其修改结果需要反复审查和人工测试，不能轻信任务完成报告，小心它一本正经地跟你胡扯。</description><pubDate>Wed, 16 Dec 2026 07:31:26 GMT</pubDate><content:encoded>&lt;p&gt;（仅用它修了点 -&amp;gt; 明确的 bug &amp;lt;-，并没有触碰到其它复杂的 作战系统）&lt;/p&gt;
+&lt;p&gt;个人评价： 能用，智力尚可，能够完成大部分目标明确的开发任务，但在复杂逻辑、细节处理和缺陷修复方面仍有不足。&lt;/p&gt;
+&lt;p&gt;❗对其修改结果需要反复审查和人工测试，不能轻信任务完成报告，小心它一本正经地跟你胡扯。&lt;/p&gt;
+&lt;p&gt;背景项目：一个纯前端、以观察为核心的 3D 军事沙盒模拟游戏。（游戏核心：没有胜负目标，重点是以俯瞰视角观察一套会自行运转的多基地作战系统——巡逻、来袭、拦截、战损、维修、补给、跨站运输。）&lt;/p&gt;
+&lt;p&gt;任务提示词：主要为较为明确的“缺陷修复与细节优化”，无模糊性的许愿式要求，共15项任务&lt;/p&gt;
+&lt;p&gt;人工功能性测试结果：15 项任务仅完成13项，2 项缺陷修复无效（完全是在和我胡扯）&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;空中加油机加油动画，原bug：油管与受油机未正确对接上，现：不仅没修复，油管与受油机离得更远。还把受油机仰角弄为约35度，加油机俯角约35度，形成个超诡异的 V 形❗&lt;/li&gt;
+&lt;li&gt;轰炸机武器，原bug：轰炸机与战斗机用同种武器（机炮与导弹），现：只把导弹名字改为炸弹，但炸弹还是像导弹一样发射出去打&lt;/li&gt;
+&lt;/ol&gt;
+&lt;figure&gt;&lt;img src=&quot;https://k-pan-r2.pzyq.dpdns.org/blog/post/note/DeepSeek-V4-1-Flash-1214-%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%91%8A/msedge_HopubZwvh8.webp&quot; alt=&quot;空中加油&quot; loading=&quot;lazy&quot; /&gt;&lt;figcaption&gt;空中加油&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;用时: 1小时11分10秒&lt;/p&gt;
+&lt;p&gt;Token: 95.9M（0.959亿）&lt;/p&gt;
+&lt;p&gt;缓存命中率: 97.0%&lt;/p&gt;
+&lt;p&gt;最终费用: ¥9.0073&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;性价比（与 ChatGPT Plus 6.3 Astra对比）&lt;/p&gt;
+&lt;p&gt;模型 DeepSeek-V4.1-Flash-1214(max)  gpt-6.3-Astra(Extra High)
+时耗 1小时 半小时
+花费 ¥9  ¥3.3（约50%的5小时额度）&lt;/p&gt;
+&lt;p&gt;注意：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;GPT的耗时及费用均为个人根据自己在12-14天的使用估算，并非官方数据，实际情况可能存在差异。&lt;/li&gt;
+&lt;li&gt;看时耗和花费，不考虑质量&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;比较用的agent、模型来源：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;deepseek&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;agent: deepseek harness (opt模式)&lt;/li&gt;
+&lt;li&gt;type: 官方 API&lt;/li&gt;
+&lt;li&gt;model: DeepSeek-V4.1-Flash-1214&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+&lt;li&gt;gpt-6.3-Astra&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;agent: codex&lt;/li&gt;
+&lt;li&gt;type: 官方 ChatGPT Plus&lt;/li&gt;
+&lt;li&gt;model: gpt-6.3-Astra&lt;/li&gt;
+&lt;li&gt;花费估算公式： 135/4/5*5小时额度占比&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;注意：&lt;/p&gt;
+&lt;p&gt;以上评价均为 kissablecho 基于个人实际使用体验得出的主观观点，仅供参考，不代表其他用户的观点，也不构成对模型综合能力的客观评价。&lt;/p&gt;
+&lt;p&gt;其中，ChatGPT 的耗时及费用均为个人估算，并非官方数据，实际情况可能存在差异。&lt;/p&gt;</content:encoded><category>category:便笺</category></item><item><title>Posts: 《韭菜的一生》</title><link>https://blog.ksable.top/en/post/post/posts-%E9%9F%AD%E8%8F%9C%E7%9A%84%E4%B8%80%E7%94%9F</link><guid isPermaLink="false">en:post/posts-韭菜的一生</guid><description>《韭菜的一生》
 这是小葱，收获时你要连根拔起。而这是韭菜，收获时却要用刀割。
 你要问为啥他俩的待遇不一样，那我只能说韭菜。
 葱如果被割了，那就很难再长出新苗。韭菜就不一样了，生命力极其顽强，割完一茬又长一茬，割得越勤，长得越快。理论上来说，只要韭菜不死，就永远割不完。</description><pubDate>Sun, 13 Dec 2026 17:42:39 GMT</pubDate><content:encoded>&lt;h3&gt;《韭菜的一生》&lt;a href=&quot;#韭菜的一生&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
@@ -1663,4 +1710,4 @@ AI</description><pubDate>Tue, 21 Jul 2026 15:33:39 GMT</pubDate><content:encoded
 &lt;/ol&gt;
 &lt;div&gt;
 &lt;p&gt;保我过科目一吧 &lt;/p&gt;
-&lt;/div&gt;</content:encoded><category>category:便笺</category></item><item><title>🔒 碎碎念-26-07-10 恶梦</title><link>https://blog.ksable.top/en/post/ssn/%E7%A2%8E%E7%A2%8E%E5%BF%B5-26-07-10-%E6%81%B6%E6%A2%A6</link><guid isPermaLink="false">en:ssn/碎碎念-26-07-10-恶梦</guid><description>This post is encrypted. Please view it on the website.</description><pubDate>Fri, 10 Jul 2026 05:16:34 GMT</pubDate><content:encoded>&lt;p&gt;This post is encrypted. Please view it on the website.&lt;/p&gt;</content:encoded><category>category:碎碎念</category><category>tag:S-2</category></item></channel></rss>
+&lt;/div&gt;</content:encoded><category>category:便笺</category></item></channel></rss>
