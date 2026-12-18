@@ -1,4 +1,558 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s Nest</title><description>A blog about life &amp; tech</description><link>https://blog.ksable.top</link><language>en</language><item><title>便笺: DeepSeek-V4.1-Flash-1214 的个人体验报告</title><link>https://blog.ksable.top/en/post/note/%E4%BE%BF%E7%AC%BA-deepseek-v4-1-flash-1214-%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%91%8A</link><guid isPermaLink="false">en:note/便笺-deepseek-v4-1-flash-1214-的个人体验报告</guid><description>个人评价： 能用，智力尚可，能够完成大部分目标明确的开发任务，但在复杂逻辑、细节处理和缺陷修复方面仍有不足。对其修改结果需要反复审查和人工测试，不能轻信任务完成报告，小心它一本正经地跟你胡扯。</description><pubDate>Wed, 16 Dec 2026 07:31:26 GMT</pubDate><content:encoded>&lt;p&gt;（仅用它修了点 -&amp;gt; 明确的 bug &amp;lt;-，并没有触碰到其它复杂的 作战系统）&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/rss/feed.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ksable&apos;s Nest</title><description>A blog about life &amp; tech</description><link>https://blog.ksable.top</link><language>en</language><item><title>便笺: C 语言数据类型与格式化输入输出</title><link>https://blog.ksable.top/en/post/note/%E4%BE%BF%E7%AC%BA-c-%E8%AF%AD%E8%A8%80%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA</link><guid isPermaLink="false">en:note/便笺-c-语言数据类型与格式化输入输出</guid><description>1. 基本数据类型
+整型
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+类型常见大小常见取值范围signed char1 字节-128 ~ 127unsigned char1 字节0 ~ 255short2 字节-32768</description><pubDate>Fri, 18 Dec 2026 00:59:04 GMT</pubDate><content:encoded>&lt;h2&gt;1. 基本数据类型&lt;a href=&quot;#1-基本数据类型&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h3&gt;整型&lt;a href=&quot;#整型&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;类型&lt;/th&gt;&lt;th&gt;常见大小&lt;/th&gt;&lt;th&gt;常见取值范围&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;signed char&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1 字节&lt;/td&gt;&lt;td&gt;-128 ~ 127&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned char&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1 字节&lt;/td&gt;&lt;td&gt;0 ~ 255&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;short&lt;/code&gt;&lt;/td&gt;&lt;td&gt;2 字节&lt;/td&gt;&lt;td&gt;-32768 ~ 32767&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned short&lt;/code&gt;&lt;/td&gt;&lt;td&gt;2 字节&lt;/td&gt;&lt;td&gt;0 ~ 65535&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;int&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4 字节&lt;/td&gt;&lt;td&gt;-2147483648 ~ 2147483647&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned int&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4 字节&lt;/td&gt;&lt;td&gt;0 ~ 4294967295&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4 或 8 字节&lt;/td&gt;&lt;td&gt;取决于平台&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4 或 8 字节&lt;/td&gt;&lt;td&gt;取决于平台&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;8 字节&lt;/td&gt;&lt;td&gt;-2⁶³ ~ 2⁶³-1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned long long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;8 字节&lt;/td&gt;&lt;td&gt;0 ~ 2⁶⁴-1&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;signed&lt;/code&gt; 表示有符号，&lt;code&gt;unsigned&lt;/code&gt; 表示无符号。&lt;code&gt;short&lt;/code&gt;、&lt;code&gt;long&lt;/code&gt; 和 &lt;code&gt;long long&lt;/code&gt; 可以省略后面的 &lt;code&gt;int&lt;/code&gt;。&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; a &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; -&lt;/span&gt;&lt;span&gt;100&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;unsigned&lt;/span&gt;&lt;span&gt; int&lt;/span&gt;&lt;span&gt; b &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 100&lt;/span&gt;&lt;span&gt;U&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;long&lt;/span&gt;&lt;span&gt; c &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 100000&lt;/span&gt;&lt;span&gt;L&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;long&lt;/span&gt;&lt;span&gt; long&lt;/span&gt;&lt;span&gt; d &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 9999999999&lt;/span&gt;&lt;span&gt;LL&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;浮点型&lt;a href=&quot;#浮点型&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;类型&lt;/th&gt;&lt;th&gt;常见大小&lt;/th&gt;&lt;th&gt;有效数字精度&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;float&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4 字节&lt;/td&gt;&lt;td&gt;约 6~7 位&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;double&lt;/code&gt;&lt;/td&gt;&lt;td&gt;8 字节&lt;/td&gt;&lt;td&gt;约 15~16 位&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long double&lt;/code&gt;&lt;/td&gt;&lt;td&gt;取决于平台&lt;/td&gt;&lt;td&gt;不低于 double&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;float&lt;/span&gt;&lt;span&gt; a &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 3.14&lt;/span&gt;&lt;span&gt;f&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;double&lt;/span&gt;&lt;span&gt; b &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 3.141592653589793&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;long&lt;/span&gt;&lt;span&gt; double&lt;/span&gt;&lt;span&gt; c &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 3.141592653589793&lt;/span&gt;&lt;span&gt;L&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;有效数字精度不等于小数点后的位数。&lt;/p&gt;
+&lt;h3&gt;字符与字符串&lt;a href=&quot;#字符与字符串&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;char&lt;/code&gt; 占 1 个 C 字节，其有无符号取决于实现。C 语言没有独立的字符串基本类型，通常使用以 &lt;code&gt;\0&lt;/code&gt; 结尾的字符数组。&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;char&lt;/span&gt;&lt;span&gt; ch &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; &apos;A&apos;&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;char&lt;/span&gt;&lt;span&gt; name&lt;/span&gt;&lt;span&gt;[&lt;/span&gt;&lt;span&gt;20&lt;/span&gt;&lt;span&gt;] &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; &quot;Hello&quot;&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;code&gt;Hello&lt;/code&gt; 的存储：&lt;code&gt;H&lt;/code&gt;、&lt;code&gt;e&lt;/code&gt;、&lt;code&gt;l&lt;/code&gt;、&lt;code&gt;l&lt;/code&gt;、&lt;code&gt;o&lt;/code&gt;、&lt;code&gt;\0&lt;/code&gt;。&lt;/p&gt;
+&lt;h3&gt;其他类型&lt;a href=&quot;#其他类型&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;类型&lt;/th&gt;&lt;th&gt;作用&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;_Bool&lt;/code&gt; / &lt;code&gt;bool&lt;/code&gt;&lt;/td&gt;&lt;td&gt;布尔类型（C99 至 C17 使用 bool 时包含 stdbool.h）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;void&lt;/code&gt;&lt;/td&gt;&lt;td&gt;表示无值等&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;struct&lt;/code&gt;&lt;/td&gt;&lt;td&gt;结构体&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;union&lt;/code&gt;&lt;/td&gt;&lt;td&gt;共用体&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;enum&lt;/code&gt;&lt;/td&gt;&lt;td&gt;枚举&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;指针&lt;/td&gt;&lt;td&gt;存储地址&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数组&lt;/td&gt;&lt;td&gt;存储多个相同类型的元素&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;以上大小以常见现代平台（8 位字节）为例，不是所有平台的固定值。可用 &lt;code&gt;sizeof&lt;/code&gt; 查看大小，使用 &lt;code&gt;&amp;lt;limits.h&amp;gt;&lt;/code&gt; 和 &lt;code&gt;&amp;lt;float.h&amp;gt;&lt;/code&gt; 查看类型限制。&lt;/p&gt;
+&lt;h2&gt;2. printf 与 scanf 格式说明符对照表&lt;a href=&quot;#2-printf-与-scanf-格式说明符对照表&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;数据类型&lt;/th&gt;&lt;th&gt;printf 输出&lt;/th&gt;&lt;th&gt;scanf 输入&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;char&lt;/code&gt;（字符）&lt;/td&gt;&lt;td&gt;&lt;code&gt;%c&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;signed char&lt;/code&gt;（整数）&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hhd&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hhd&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned char&lt;/code&gt;（整数）&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hhu&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hhu&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;short&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hd&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hd&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned short&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hu&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%hu&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;int&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%d&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%d&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned int&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%u&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%u&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%ld&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%ld&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%lu&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%lu&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%lld&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%lld&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;unsigned long long&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%llu&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%llu&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;float&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%f&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;double&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%lf&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;long double&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%Lf&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%Lf&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;字符串&lt;/td&gt;&lt;td&gt;&lt;code&gt;%s&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%s&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;void *&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%p&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%p&lt;/code&gt;（参数为 &lt;code&gt;void **&lt;/code&gt;）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;size_t&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%zu&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;%zu&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;注意：printf 中 float 会自动提升为 double，因此两者都使用 %f；scanf 中则必须区分 %f 和 %lf。&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;3. printf 格式化输出&lt;a href=&quot;#3-printf-格式化输出&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;需要包含头文件 &lt;code&gt;&amp;lt;stdio.h&amp;gt;&lt;/code&gt;。&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; age &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 18&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;double&lt;/span&gt;&lt;span&gt; score &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; 98.5&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;char&lt;/span&gt;&lt;span&gt; grade &lt;/span&gt;&lt;span&gt;=&lt;/span&gt;&lt;span&gt; &apos;A&apos;&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;年龄：&lt;/span&gt;&lt;span&gt;%d\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, age);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;成绩：&lt;/span&gt;&lt;span&gt;%.1f\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, score);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;等级：&lt;/span&gt;&lt;span&gt;%c\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, grade);&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;常用转换说明符&lt;a href=&quot;#常用转换说明符&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;说明符&lt;/th&gt;&lt;th&gt;作用&lt;/th&gt;&lt;th&gt;输出示例&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%d&lt;/code&gt; / &lt;code&gt;%i&lt;/code&gt;&lt;/td&gt;&lt;td&gt;十进制有符号整数&lt;/td&gt;&lt;td&gt;255&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%u&lt;/code&gt;&lt;/td&gt;&lt;td&gt;十进制无符号整数&lt;/td&gt;&lt;td&gt;255&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%o&lt;/code&gt;&lt;/td&gt;&lt;td&gt;八进制无符号整数&lt;/td&gt;&lt;td&gt;377&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%x&lt;/code&gt; / &lt;code&gt;%X&lt;/code&gt;&lt;/td&gt;&lt;td&gt;十六进制无符号整数&lt;/td&gt;&lt;td&gt;ff / FF&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;普通浮点数&lt;/td&gt;&lt;td&gt;3.140000&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%e&lt;/code&gt; / &lt;code&gt;%E&lt;/code&gt;&lt;/td&gt;&lt;td&gt;科学计数法&lt;/td&gt;&lt;td&gt;3.140000e+00&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%g&lt;/code&gt; / &lt;code&gt;%G&lt;/code&gt;&lt;/td&gt;&lt;td&gt;自动选择浮点表示&lt;/td&gt;&lt;td&gt;3.14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%c&lt;/code&gt;&lt;/td&gt;&lt;td&gt;字符&lt;/td&gt;&lt;td&gt;A&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%s&lt;/code&gt;&lt;/td&gt;&lt;td&gt;字符串&lt;/td&gt;&lt;td&gt;Hello&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%p&lt;/code&gt;&lt;/td&gt;&lt;td&gt;指针地址&lt;/td&gt;&lt;td&gt;由实现决定&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%%&lt;/code&gt;&lt;/td&gt;&lt;td&gt;百分号&lt;/td&gt;&lt;td&gt;%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3&gt;格式说明符结构&lt;a href=&quot;#格式说明符结构&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;%[标志][宽度][.精度][长度修饰符]转换说明符&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;格式&lt;/th&gt;&lt;th&gt;含义&lt;/th&gt;&lt;th&gt;示例输出（· 表示空格）&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%5d&lt;/code&gt;&lt;/td&gt;&lt;td&gt;最小宽度 5，右对齐&lt;/td&gt;&lt;td&gt;&lt;code&gt;···42&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%-5d&lt;/code&gt;&lt;/td&gt;&lt;td&gt;最小宽度 5，左对齐&lt;/td&gt;&lt;td&gt;&lt;code&gt;42···&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%05d&lt;/code&gt;&lt;/td&gt;&lt;td&gt;不足宽度补零&lt;/td&gt;&lt;td&gt;&lt;code&gt;00042&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%+d&lt;/code&gt;&lt;/td&gt;&lt;td&gt;显示正负号&lt;/td&gt;&lt;td&gt;&lt;code&gt;+42&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%.2f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;保留两位小数&lt;/td&gt;&lt;td&gt;&lt;code&gt;3.14&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%8.2f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;最小宽度 8，保留两位小数&lt;/td&gt;&lt;td&gt;&lt;code&gt;····3.14&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%#x&lt;/code&gt;&lt;/td&gt;&lt;td&gt;非零十六进制数加前缀&lt;/td&gt;&lt;td&gt;&lt;code&gt;0xff&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;%.3s&lt;/code&gt;&lt;/td&gt;&lt;td&gt;最多输出 3 个字节&lt;/td&gt;&lt;td&gt;&lt;code&gt;Hel&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;宽度是最小宽度，不会截断过长的数字。常见长度修饰符有 &lt;code&gt;hh&lt;/code&gt;、&lt;code&gt;h&lt;/code&gt;、&lt;code&gt;l&lt;/code&gt;、&lt;code&gt;ll&lt;/code&gt;、&lt;code&gt;L&lt;/code&gt;、&lt;code&gt;z&lt;/code&gt;。&lt;/p&gt;
+&lt;h2&gt;4. scanf 格式化输入&lt;a href=&quot;#4-scanf-格式化输入&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; age;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;float&lt;/span&gt;&lt;span&gt; height;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;double&lt;/span&gt;&lt;span&gt; score;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;age&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%f&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;height&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%lf&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;score&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;为什么需要 &amp;amp;？&lt;a href=&quot;#为什么需要-&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;&amp;amp;&lt;/code&gt; 是取地址运算符。printf 读取值，而 scanf 需要地址才能写入变量。&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; a;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;span&gt; // 正确&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;// scanf(&quot;%d&quot;, a); // 错误：未定义行为&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;字符数组名通常会转换为首元素指针，因此不需要额外加 &lt;code&gt;&amp;amp;&lt;/code&gt;：&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;char&lt;/span&gt;&lt;span&gt; name&lt;/span&gt;&lt;span&gt;[&lt;/span&gt;&lt;span&gt;20&lt;/span&gt;&lt;span&gt;];&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%19s&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, name);&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;code&gt;%19s&lt;/code&gt; 最多读取 19 个非空白字节，预留一个字节存放 &lt;code&gt;\0&lt;/code&gt;。读取含空格的一整行可使用 &lt;code&gt;fgets&lt;/code&gt;。&lt;/p&gt;
+&lt;h3&gt;一次输入多个变量&lt;a href=&quot;#一次输入多个变量&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; a, b;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;float&lt;/span&gt;&lt;span&gt; c;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt; %d&lt;/span&gt;&lt;span&gt; %f&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;b&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;c&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;// 输入：10 20 3.14&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;b&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;// 输入：10,20&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h3&gt;字符输入与空白字符&lt;a href=&quot;#字符输入与空白字符&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; a;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;char&lt;/span&gt;&lt;span&gt; ch;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot; &lt;/span&gt;&lt;span&gt;%c&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;ch&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;code&gt;%c&lt;/code&gt; 不会自动跳过空白字符；前面的空格可以跳过残留的换行、空格等。&lt;code&gt;%s&lt;/code&gt; 和大多数数值转换会自动跳过前导空白。&lt;/p&gt;
+&lt;h3&gt;返回值&lt;a href=&quot;#返回值&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;scanf 返回成功赋值的项目数量；如果在第一次转换完成前发生输入失败，则返回 EOF。&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; a;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;if&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%d&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;a&lt;/span&gt;&lt;span&gt;) &lt;/span&gt;&lt;span&gt;==&lt;/span&gt;&lt;span&gt; 1&lt;/span&gt;&lt;span&gt;) {&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;输入成功&lt;/span&gt;&lt;span&gt;\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;} &lt;/span&gt;&lt;span&gt;else&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;输入错误&lt;/span&gt;&lt;span&gt;\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;code&gt;%d&lt;/code&gt; 按十进制输入，&lt;code&gt;%i&lt;/code&gt; 可自动识别十进制、八进制（0 前缀）和十六进制（0x 前缀）。scanf 的宽度限制读取量，不支持 printf 式的小数精度；例如 &lt;code&gt;%.2f&lt;/code&gt; 不是合法的 scanf 格式。&lt;/p&gt;
+&lt;h2&gt;5. 常用转义字符&lt;a href=&quot;#5-常用转义字符&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;转义字符&lt;/th&gt;&lt;th&gt;含义&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\n&lt;/code&gt;&lt;/td&gt;&lt;td&gt;换行&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\t&lt;/code&gt;&lt;/td&gt;&lt;td&gt;水平制表符&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\r&lt;/code&gt;&lt;/td&gt;&lt;td&gt;回车&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\b&lt;/code&gt;&lt;/td&gt;&lt;td&gt;退格&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\a&lt;/code&gt;&lt;/td&gt;&lt;td&gt;响铃&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\\&lt;/code&gt;&lt;/td&gt;&lt;td&gt;反斜杠&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\&quot;&lt;/code&gt;&lt;/td&gt;&lt;td&gt;双引号&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\&apos;&lt;/code&gt;&lt;/td&gt;&lt;td&gt;单引号&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;code&gt;\0&lt;/code&gt;&lt;/td&gt;&lt;td&gt;空字符&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2&gt;6. 完整程序示例&lt;a href=&quot;#6-完整程序示例&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;#include&lt;/span&gt;&lt;span&gt; &amp;lt;stdio.h&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; main&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;void&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;{&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    char&lt;/span&gt;&lt;span&gt; name&lt;/span&gt;&lt;span&gt;[&lt;/span&gt;&lt;span&gt;20&lt;/span&gt;&lt;span&gt;], grade;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    int&lt;/span&gt;&lt;span&gt; age;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    float&lt;/span&gt;&lt;span&gt; height;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    double&lt;/span&gt;&lt;span&gt; score;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;请输入姓名、年龄、身高、成绩和等级：&lt;/span&gt;&lt;span&gt;\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    if&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span&gt;scanf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;%19s&lt;/span&gt;&lt;span&gt; %d&lt;/span&gt;&lt;span&gt; %f&lt;/span&gt;&lt;span&gt; %lf&lt;/span&gt;&lt;span&gt; %c&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, name, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;age, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;height,&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;              &amp;amp;&lt;/span&gt;&lt;span&gt;score, &lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span&gt;grade) &lt;/span&gt;&lt;span&gt;!=&lt;/span&gt;&lt;span&gt; 5&lt;/span&gt;&lt;span&gt;) {&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;        printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;输入错误&lt;/span&gt;&lt;span&gt;\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;        return&lt;/span&gt;&lt;span&gt; 1&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    }&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;姓名：&lt;/span&gt;&lt;span&gt;%s\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, name);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;年龄：&lt;/span&gt;&lt;span&gt;%d\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, age);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;身高：&lt;/span&gt;&lt;span&gt;%.2f\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, height);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;成绩：&lt;/span&gt;&lt;span&gt;%.2f\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, score);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    printf&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&quot;等级：&lt;/span&gt;&lt;span&gt;%c\n&lt;/span&gt;&lt;span&gt;&quot;&lt;/span&gt;&lt;span&gt;, grade);&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;    return&lt;/span&gt;&lt;span&gt; 0&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;7. 考试重点速记&lt;a href=&quot;#7-考试重点速记&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;int&lt;/code&gt;：输入输出均用 &lt;code&gt;%d&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;float&lt;/code&gt;：输入输出均用 &lt;code&gt;%f&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;double&lt;/code&gt;：输入 &lt;code&gt;%lf&lt;/code&gt;，输出 &lt;code&gt;%f&lt;/code&gt;（现代 C 中 &lt;code&gt;%lf&lt;/code&gt; 输出也有效）。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;char&lt;/code&gt;：&lt;code&gt;%c&lt;/code&gt;；字符串：&lt;code&gt;%s&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;long&lt;/code&gt;：&lt;code&gt;%ld&lt;/code&gt;；&lt;code&gt;long long&lt;/code&gt;：&lt;code&gt;%lld&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;printf 输出值，scanf 接收地址；字符数组名通常不加 &lt;code&gt;&amp;amp;&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;%.2f&lt;/code&gt; 输出两位小数，&lt;code&gt;%05d&lt;/code&gt; 不足五位补零。&lt;/li&gt;
+&lt;li&gt;字符用单引号，字符串用双引号。&lt;/li&gt;
+&lt;li&gt;格式说明符必须与参数类型匹配，否则可能产生未定义行为。&lt;/li&gt;
+&lt;li&gt;检查 scanf 返回值，限制字符串输入宽度。&lt;/li&gt;
+&lt;/ul&gt;</content:encoded></item><item><title>便笺: DeepSeek-V4.1-Flash-1214 的个人体验报告</title><link>https://blog.ksable.top/en/post/note/%E4%BE%BF%E7%AC%BA-deepseek-v4-1-flash-1214-%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%91%8A</link><guid isPermaLink="false">en:note/便笺-deepseek-v4-1-flash-1214-的个人体验报告</guid><description>个人评价： 能用，智力尚可，能够完成大部分目标明确的开发任务，但在复杂逻辑、细节处理和缺陷修复方面仍有不足。对其修改结果需要反复审查和人工测试，不能轻信任务完成报告，小心它一本正经地跟你胡扯。</description><pubDate>Wed, 16 Dec 2026 07:31:26 GMT</pubDate><content:encoded>&lt;p&gt;（仅用它修了点 -&amp;gt; 明确的 bug &amp;lt;-，并没有触碰到其它复杂的 作战系统）&lt;/p&gt;
 &lt;p&gt;个人评价： 能用，智力尚可，能够完成大部分目标明确的开发任务，但在复杂逻辑、细节处理和缺陷修复方面仍有不足。&lt;/p&gt;
 &lt;p&gt;❗对其修改结果需要反复审查和人工测试，不能轻信任务完成报告，小心它一本正经地跟你胡扯。&lt;/p&gt;
 &lt;p&gt;背景项目：一个纯前端、以观察为核心的 3D 军事沙盒模拟游戏。（游戏核心：没有胜负目标，重点是以俯瞰视角观察一套会自行运转的多基地作战系统——巡逻、来袭、拦截、战损、维修、补给、跨站运输。）&lt;/p&gt;
@@ -1021,693 +1575,4 @@ AI</description><pubDate>Tue, 21 Jul 2026 15:33:39 GMT</pubDate><content:encoded
 &lt;p&gt;I felt like I was about to memorize that entire 《Points Management Measures》. ~ ~ ~&lt;/p&gt;
 &lt;p&gt;Then I went to take the exam. I was super nervous during the test and felt especially cold.&lt;/p&gt;
 &lt;p&gt;Thankfully, I passed, with 99 points.&lt;/p&gt;
-&lt;p&gt;~~But I really want to swear—why were the questions this time so easy? There were fewer than 6 questions on points and fines, the stuff I’d memorized by heart. Ahhhhh ~ ~ ~~&lt;/p&gt;</content:encoded><category>category:碎碎念</category><category>tag:S-4</category></item><item><title>便笺: 科目一 · 道路交通安全违法记分笔记</title><link>https://blog.ksable.top/en/post/note/%E4%BE%BF%E7%AC%BA-%E7%A7%91%E7%9B%AE%E4%B8%80-%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E8%BF%9D%E6%B3%95%E8%AE%B0%E5%88%86%E7%AC%94%E8%AE%B0</link><guid isPermaLink="false">en:note/便笺-科目一-道路交通安全违法记分笔记</guid><description>
-本文基于 公安部第163号令《道路交通安全违法行为记分管理办法》（2022年4月1日起施行） 进行整理。不能保证所有内容的准确性。若有错误，请以官方法规为准。
-
-
- 依据：公安部第163号令《道路交通安全违法行为记分管理办法》（2022年4月1日起施行）
- 分值：12分 / 9分 / 6分 /</description><pubDate>Sun, 19 Jul 2026 18:05:30 GMT</pubDate><content:encoded>&lt;div&gt;
-&lt;p&gt;本文基于 &lt;a href=&quot;https://www.gov.cn/gongbao/content/2022/content_5679697.htm&quot;&gt;公安部第163号令《道路交通安全违法行为记分管理办法》（2022年4月1日起施行）&lt;/a&gt; 进行整理。不能保证所有内容的准确性。若有错误，请以&lt;a href=&quot;https://www.gov.cn/gongbao/content/2022/content_5679697.htm&quot;&gt;官方法规&lt;/a&gt;为准。&lt;/p&gt;
-&lt;/div&gt;
-&lt;blockquote&gt;
-&lt;p&gt; 依据：&lt;a href=&quot;https://www.gov.cn/gongbao/content/2022/content_5679697.htm&quot;&gt;公安部第163号令《道路交通安全违法行为记分管理办法》（2022年4月1日起施行）&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt; 分值：12分 / 9分 / 6分 / 3分 / 1分&lt;/p&gt;
-&lt;p&gt; 记分周期：12个月，满分12分&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 记分分值总览&lt;a href=&quot;#-记分分值总览&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;分值&lt;/th&gt;&lt;th&gt;条数&lt;/th&gt;&lt;th&gt;严重程度&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;12分&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;7条&lt;/td&gt;&lt;td&gt; 最严重&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;9分&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;7条&lt;/td&gt;&lt;td&gt; 严重&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;6分&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;11条&lt;/td&gt;&lt;td&gt; 较重&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;15条&lt;/td&gt;&lt;td&gt; 一般&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;1分&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;10条&lt;/td&gt;&lt;td&gt;⚪ 较轻&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 一次记 12 分（共 7 条）&lt;a href=&quot;#-一次记-12-分共-7-条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：酒、逃、替、伪造、逆&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;违法行为&lt;/th&gt;&lt;th&gt;记忆口诀&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;&lt;strong&gt;饮酒后&lt;/strong&gt;驾驶机动车&lt;/td&gt;&lt;td&gt; 酒驾必12分&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;造成&lt;strong&gt;致人轻伤以上或死亡&lt;/strong&gt;的交通事故后&lt;strong&gt;逃逸&lt;/strong&gt;，尚不构成犯罪&lt;/td&gt;&lt;td&gt; 伤亡逃逸&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;&lt;strong&gt;使用伪造、变造&lt;/strong&gt;的号牌/行驶证/驾驶证/校车标牌，或&lt;strong&gt;使用其他车辆&lt;/strong&gt;号牌/行驶证&lt;/td&gt;&lt;td&gt; 假牌假证&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/公路客运/旅游客运&lt;/strong&gt;载人超&lt;strong&gt;20%以上&lt;/strong&gt;，或&lt;strong&gt;其他载客汽车&lt;/strong&gt;超&lt;strong&gt;100%以上&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 严重超载&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/中型以上客货车/危险品车&lt;/strong&gt;在高速/快速路超速&lt;strong&gt;20%以上&lt;/strong&gt;，或&lt;strong&gt;其他机动车&lt;/strong&gt;在高速/快速路超速&lt;strong&gt;50%以上&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;⚡ 高速狂飙&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;在&lt;strong&gt;高速/快速路&lt;/strong&gt;上&lt;strong&gt;倒车、逆行、穿越中央分隔带掉头&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;↩️ 高速倒逆&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;&lt;strong&gt;代替他人&lt;/strong&gt;接受处罚和记分&lt;strong&gt;牟取经济利益&lt;/strong&gt;（买分卖分）&lt;/td&gt;&lt;td&gt; 卖分牟利&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 一次记 9 分（共 7 条）&lt;a href=&quot;#-一次记-9-分共-7-条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：高速违停、无牌 / 遮牌、驾驶车型不符、无校车资格、疲劳驾驶 4 小时 +&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;违法行为&lt;/th&gt;&lt;th&gt;记忆口诀&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;7座以上&lt;/strong&gt;载客汽车超载&lt;strong&gt;50%以上未达100%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 7座半超&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/中型以上客货车/危险品车&lt;/strong&gt;在&lt;strong&gt;高速/快速路以外&lt;/strong&gt;道路超速&lt;strong&gt;50%以上&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;️ 普路狂飙&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;在&lt;strong&gt;高速/快速路&lt;/strong&gt;上&lt;strong&gt;违法停车&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;️ 高速违停&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;&lt;strong&gt;未悬挂号牌&lt;/strong&gt;或&lt;strong&gt;故意遮挡、污损&lt;/strong&gt;号牌上道路行驶&lt;/td&gt;&lt;td&gt; 无牌遮牌&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;与准驾车型不符&lt;/strong&gt;的机动车&lt;/td&gt;&lt;td&gt; 准驾不符&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;&lt;strong&gt;未取得校车驾驶资格&lt;/strong&gt;驾驶校车&lt;/td&gt;&lt;td&gt; 无证开校车&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;连续驾驶&lt;strong&gt;中型以上载客汽车/危险品车&lt;/strong&gt;超&lt;strong&gt;4小时&lt;/strong&gt;未休息或休息少于&lt;strong&gt;20分钟&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 客危疲劳&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 一次记 6 分（共 11 条）&lt;a href=&quot;#-一次记-6-分共-11-条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：危化品违规、闯红灯、暂扣证驾车、轻微伤逃逸&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;违法行为&lt;/th&gt;&lt;th&gt;记忆口诀&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/公路客运/旅游客运&lt;/strong&gt;超载&lt;strong&gt;未达20%&lt;/strong&gt;，或&lt;strong&gt;7座以上&lt;/strong&gt;超&lt;strong&gt;20%&lt;sub&gt;50%&lt;/sub&gt;&lt;/strong&gt;，或&lt;strong&gt;其他载客汽车&lt;/strong&gt;超&lt;strong&gt;50%100%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 中度过载&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/中型以上客货车/危险品车&lt;/strong&gt;在高速/快速路超速&lt;strong&gt;未达20%&lt;/strong&gt;，或在普通路超速&lt;strong&gt;20%~50%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;⚡ 中度超速&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/客货车/危险品车以外&lt;/strong&gt;的机动车在高速/快速路超速&lt;strong&gt;20%~50%&lt;/strong&gt;，或在普通路超速&lt;strong&gt;50%以上&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 小车超速&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;载货汽车超载&lt;strong&gt;超过最大允许总质量50%以上&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 严重超货&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;运载&lt;strong&gt;爆炸/易燃易爆/剧毒/放射性&lt;/strong&gt;等危险品，&lt;strong&gt;未按指定时间路线速度&lt;/strong&gt;行驶或未悬挂警示标志&lt;/td&gt;&lt;td&gt;☢️ 危险品违规&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;运载&lt;strong&gt;超限不可解体&lt;/strong&gt;物品，&lt;strong&gt;未按指定时间路线速度&lt;/strong&gt;或未挂警示标志&lt;/td&gt;&lt;td&gt; 超限违规&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;运输危险化学品&lt;strong&gt;未经批准进入禁行区域&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 擅闯禁区&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;&lt;strong&gt;不按交通信号灯指示通行&lt;/strong&gt;（闯红灯）&lt;/td&gt;&lt;td&gt; 闯红灯&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;&lt;strong&gt;驾驶证被暂扣/扣留期间&lt;/strong&gt;驾驶机动车&lt;/td&gt;&lt;td&gt; 被扣仍驾&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;10&lt;/td&gt;&lt;td&gt;造成&lt;strong&gt;致人轻微伤或财产损失&lt;/strong&gt;交通事故后&lt;strong&gt;逃逸&lt;/strong&gt;，尚不构成犯罪&lt;/td&gt;&lt;td&gt; 轻微逃逸&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;11&lt;/td&gt;&lt;td&gt;在&lt;strong&gt;高速/快速路&lt;/strong&gt;上&lt;strong&gt;违法占用应急车道&lt;/strong&gt;行驶&lt;/td&gt;&lt;td&gt; 占应急道&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 一次记 3 分（共 15 条）&lt;a href=&quot;#-一次记-3-分共-15-条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：不按车道、逆行、穿插、打电话、不避让行人和校车、号牌安装不当、未系安全带、摩托不戴头盔&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;违法行为&lt;/th&gt;&lt;th&gt;记忆口诀&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/客运/7座以上以外&lt;/strong&gt;的载客汽车超载&lt;strong&gt;20%~50%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 小车超载&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/客货车/危险品车以外&lt;/strong&gt;的机动车在&lt;strong&gt;普通路&lt;/strong&gt;超速&lt;strong&gt;20%~50%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;️ 普路超速&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;高速/快速路上&lt;strong&gt;不按规定车道&lt;/strong&gt;行驶&lt;/td&gt;&lt;td&gt;️ 乱变道&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;&lt;strong&gt;不按规定超车、让行&lt;/strong&gt;，或在&lt;strong&gt;普通路上逆行&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;↩️ 不让不行&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;遇前方排队/缓行时&lt;strong&gt;借道超车&lt;/strong&gt;或&lt;strong&gt;占用对面车道、穿插等候&lt;/strong&gt;（加塞）&lt;/td&gt;&lt;td&gt; 加塞插队&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;&lt;strong&gt;拨打、接听手持电话&lt;/strong&gt;等妨碍安全驾驶&lt;/td&gt;&lt;td&gt; 开车打电话&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;行经&lt;strong&gt;人行横道&lt;/strong&gt;不按规定&lt;strong&gt;减速/停车/避让行人&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 不礼让行人&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;&lt;strong&gt;不按规定避让校车&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 不让校车&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;载货汽车超载&lt;strong&gt;30%~50%&lt;/strong&gt;，或&lt;strong&gt;违反规定载客&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 货超载人&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;10&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;不按规定安装号牌&lt;/strong&gt;的机动车&lt;/td&gt;&lt;td&gt; 号牌安装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;11&lt;/td&gt;&lt;td&gt;车辆&lt;strong&gt;发生故障/事故停车后&lt;/strong&gt;，不按规定&lt;strong&gt;使用灯光或设置警告标志&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;⚠️ 故障无警示&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;12&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;未定期安检&lt;/strong&gt;的&lt;strong&gt;公路客运/旅游客运/危险品车&lt;/strong&gt;上路&lt;/td&gt;&lt;td&gt; 未年检（客危）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;13&lt;/td&gt;&lt;td&gt;校车上路前&lt;strong&gt;未检查车况&lt;/strong&gt;或驾驶&lt;strong&gt;存在隐患&lt;/strong&gt;校车&lt;/td&gt;&lt;td&gt; 校车隐患&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;14&lt;/td&gt;&lt;td&gt;连续驾驶&lt;strong&gt;载货汽车&lt;/strong&gt;超&lt;strong&gt;4小时&lt;/strong&gt;未休息或休息少于&lt;strong&gt;20分钟&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 货车疲劳&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;15&lt;/td&gt;&lt;td&gt;高速公路上&lt;strong&gt;低于规定最低时速&lt;/strong&gt;行驶&lt;/td&gt;&lt;td&gt; 高速龟速&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt;⚪ 一次记 1 分（共 10 条）&lt;a href=&quot;#-一次记-1-分共-10-条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：不会车 / 倒车 / 掉头、不按规定用灯光、违反禁行标志、载货超限&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;口诀：看到（检，标，会，安，掉，灯）扣1分&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;序号&lt;/th&gt;&lt;th&gt;违法行为&lt;/th&gt;&lt;th&gt;记忆口诀&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;&lt;strong&gt;校车/中型以上客货车/危险品车&lt;/strong&gt;在&lt;strong&gt;普通路&lt;/strong&gt;超速&lt;strong&gt;10%~20%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 微超速&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;&lt;strong&gt;不按规定会车&lt;/strong&gt;，或在&lt;strong&gt;普通路不按规定倒车/掉头&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 不会车&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;&lt;strong&gt;不按规定使用灯光&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 乱用灯&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;违反&lt;strong&gt;禁令标志、禁止标线&lt;/strong&gt;指示&lt;/td&gt;&lt;td&gt; 违禁标志&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;载货&lt;strong&gt;长度/宽度/高度超过规定&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 超尺寸&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;载货汽车超载&lt;strong&gt;未达30%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 微超货&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;未定期安检&lt;/strong&gt;的**（客危以外）**机动车上路&lt;/td&gt;&lt;td&gt; 未年检（普通）&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;擅自改变已登记结构/构造/特征&lt;/strong&gt;的载货汽车上路&lt;/td&gt;&lt;td&gt; 非法改装&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;&lt;strong&gt;未按规定系安全带&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 不系安全带&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;10&lt;/td&gt;&lt;td&gt;驾驶&lt;strong&gt;摩托车不戴安全头盔&lt;/strong&gt;&lt;/td&gt;&lt;td&gt; 不戴头盔&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 高频考点速记&lt;a href=&quot;#-高频考点速记&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;h3&gt; 超载记忆链条&lt;a href=&quot;#-超载记忆链条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;div&gt;
-&lt;p&gt;超载（货车超载）的记分标准，高速与普通道路完全一样，不做区分。&lt;/p&gt;
-&lt;/div&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;超载&lt;/th&gt;&lt;th&gt;记分标准&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;超载≥50%&lt;/td&gt;&lt;td&gt;记 6 分&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;30%≤超载＜50%&lt;/td&gt;&lt;td&gt;记 3 分&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;超载＜30%&lt;/td&gt;&lt;td&gt;记 1 分&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt; 超员记忆链条&lt;a href=&quot;#-超员记忆链条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;div&gt;
-&lt;p&gt;超员（载客汽车）的记分标准，高速与普通道路完全一样，不做区分。&lt;/p&gt;
-&lt;/div&gt;
-&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;校车/公路客运/旅游客运：&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 20%以上          → 12分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  未达 20%            → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;7座以上载客汽车：&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 100%以上          → 12分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 50%~100%         → 9分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 20%~50%          → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;其他载客汽车：&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 100%以上          → 12分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 50%~100%         → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  超 20%~50%          → 3分&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;h3&gt; 超速记忆链条&lt;a href=&quot;#-超速记忆链条&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span&gt;校车/中型以上客货车/危险品车：&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  高速/快速路 超20%以上     → 12分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  高速/快速路 未达20%        → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  普通路     超50%以上       → 9分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  普通路     20%~50%         → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  普通路     10%~20%         → 1分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;其他机动车（小车）：&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  高速/快速路 超50%以上      → 12分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  高速/快速路 20%~50%       → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  普通路     超50%以上       → 6分&lt;/span&gt;&lt;/span&gt;
-&lt;span&gt;&lt;span&gt;  普通路     20%~50%        → 3分&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;h3&gt; 「高速/快速路」专属扣分&lt;a href=&quot;#-高速快速路专属扣分&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;行为&lt;/th&gt;&lt;th&gt;分值&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;倒车、逆行、穿越中央分隔带掉头&lt;/td&gt;&lt;td&gt;&lt;strong&gt;12分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;违法停车&lt;/td&gt;&lt;td&gt;&lt;strong&gt;9分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;违法占用应急车道&lt;/td&gt;&lt;td&gt;&lt;strong&gt;6分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;不按规定车道行驶&lt;/td&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;低于最低时速(&lt;strong&gt;不包括快速路&lt;/strong&gt;)&lt;/td&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt; 「逃逸」分级&lt;a href=&quot;#-逃逸分级&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;后果&lt;/th&gt;&lt;th&gt;分值&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;致人&lt;strong&gt;轻伤以上或死亡&lt;/strong&gt; → 逃逸&lt;/td&gt;&lt;td&gt;&lt;strong&gt;12分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;致人&lt;strong&gt;轻微伤或财产损失&lt;/strong&gt; → 逃逸&lt;/td&gt;&lt;td&gt;&lt;strong&gt;6分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt; 「号牌」相关&lt;a href=&quot;#-号牌相关&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;行为&lt;/th&gt;&lt;th&gt;分值&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;伪造变造 / 使用他人号牌&lt;/td&gt;&lt;td&gt;&lt;strong&gt;12分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;未悬挂 / 故意遮挡污损&lt;/td&gt;&lt;td&gt;&lt;strong&gt;9分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;不按规定安装&lt;/td&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt; 「疲劳驾驶」对比&lt;a href=&quot;#-疲劳驾驶对比&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;车型&lt;/th&gt;&lt;th&gt;条件&lt;/th&gt;&lt;th&gt;分值&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;中型以上载客汽车 / 危险品运输车&lt;/td&gt;&lt;td&gt;连续超4小时+休息不足20分钟&lt;/td&gt;&lt;td&gt;&lt;strong&gt;9分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;载货汽车&lt;/td&gt;&lt;td&gt;连续超4小时+休息不足20分钟&lt;/td&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt; 「未年检」对比&lt;a href=&quot;#-未年检对比&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;车型&lt;/th&gt;&lt;th&gt;分值&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;公路客运 / 旅游客运 / 危险品运输车&lt;/td&gt;&lt;td&gt;&lt;strong&gt;3分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;以上以外（普通机动车）&lt;/td&gt;&lt;td&gt;&lt;strong&gt;1分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h2&gt; 加分项：学法减分&lt;a href=&quot;#-加分项学法减分&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;处理完违章后累积记分&lt;strong&gt;未满12分&lt;/strong&gt;，可通过学法减分！&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;方式&lt;/th&gt;&lt;th&gt;要求&lt;/th&gt;&lt;th&gt;减分&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;网上学习&lt;/td&gt;&lt;td&gt;3日内累计满30分钟 + 考试合格&lt;/td&gt;&lt;td&gt;&lt;strong&gt;减1分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;现场学习&lt;/td&gt;&lt;td&gt;满1小时 + 考试合格&lt;/td&gt;&lt;td&gt;&lt;strong&gt;减2分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;公益活动&lt;/td&gt;&lt;td&gt;满1小时&lt;/td&gt;&lt;td&gt;&lt;strong&gt;减1分&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;blockquote&gt;
-&lt;p&gt;⚠️ 一个记分周期内&lt;strong&gt;最多减6分&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;有以下情形之一的，不予受理：&lt;a href=&quot;#有以下情形之一的不予受理&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;在本记分周期内或者上一个记分周期内，机动车驾驶人有二次以上参加满分教育记录的。&lt;/li&gt;
-&lt;li&gt;在最近三个记分周期内，机动车驾驶人因造成交通事故后逃逸&lt;/li&gt;
-&lt;li&gt;饮酒后驾驶机动车，或者使用伪造、变造的机动车号牌、行驶证、驾驶证、校车标牌&lt;/li&gt;
-&lt;li&gt;使用其他机动车号牌、行驶证，或者买分卖分受到过处罚的&lt;/li&gt;
-&lt;li&gt;在实习期内，或者机动车驾驶证逾期未审验，或者机动车驾驶证被扣留、暂扣期间的&lt;/li&gt;
-&lt;li&gt;机动车驾驶人名下有安全技术检验超过有效期或者未按规定办理注销登记的机动车的；&lt;/li&gt;
-&lt;li&gt;在最近三个记分周期内，机动车驾驶人参加接受交通安全教育扣减交通违法行为记分或者机动车驾驶人满分教育、审验教育时，有弄虚作假、冒名顶替记录的&lt;/li&gt;
-&lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;常考: 二次以上参加满分教育记录、实习期、饮酒后的三个记分周期&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;h2&gt;⚖️ 法律责任（新增）&lt;a href=&quot;#️-法律责任新增&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;依据：《道路交通安全违法行为记分管理办法》第六章（第29~33条）&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;对驾驶人的处罚&lt;a href=&quot;#对驾驶人的处罚&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;情形&lt;/th&gt;&lt;th&gt;法律后果&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;记满12分，驾驶证被扣留或收到满分教育通知后&lt;strong&gt;30日内拒不参加&lt;/strong&gt;学习、考试的&lt;/td&gt;&lt;td&gt;公安机关交通管理部门&lt;strong&gt;公告其驾驶证停止使用&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;请他人代罚代记分&lt;/strong&gt;并支付经济利益&lt;/td&gt;&lt;td&gt;处支付经济利益&lt;strong&gt;三倍以下&lt;/strong&gt;罚款（最高≤5万元）；&lt;strong&gt;原违法行为仍依法处罚&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;代替他人&lt;/strong&gt;接受处罚和记分&lt;strong&gt;牟取经济利益&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;处违法所得&lt;strong&gt;三倍以下&lt;/strong&gt;罚款（最高≤5万元）；&lt;strong&gt;撤销原行政处罚决定&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;组织&lt;/strong&gt;他人实施上述“请人代罚”或“代人受罚”行为并牟利&lt;/td&gt;&lt;td&gt;处违法所得&lt;strong&gt;五倍以下&lt;/strong&gt;罚款（最高≤10万元）；构成治安违法的，依法治安处罚&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt;对弄虚作假的处罚&lt;a href=&quot;#对弄虚作假的处罚&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;行为&lt;/th&gt;&lt;th&gt;处罚&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;参加满分教育时&lt;strong&gt;签注记录、考试中弄虚作假&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;相应记录/成绩无效，处&lt;strong&gt;1000元以下&lt;/strong&gt;罚款&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;参加学法减分时&lt;strong&gt;弄虚作假&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;撤销减分记录，恢复记分，处&lt;strong&gt;1000元以下&lt;/strong&gt;罚款&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;代替他人&lt;/strong&gt;参加满分教育签注、考试或学法减分&lt;/td&gt;&lt;td&gt;处&lt;strong&gt;2000元以下&lt;/strong&gt;罚款&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;组织&lt;/strong&gt;他人实施上述弄虚作假行为&lt;/td&gt;&lt;td&gt;有违法所得的，处违法所得&lt;strong&gt;三倍以下&lt;/strong&gt;罚款（最高≤2万元）；无违法所得的，处&lt;strong&gt;2万元以下&lt;/strong&gt;罚款&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;h3&gt;对交通警察/辅警的处分（了解即可）&lt;a href=&quot;#对交通警察辅警的处分了解即可&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;拒不核实异议、考试舞弊、串通代罚、篡改数据、未严格审核导致代罚等情形，给予处分、解聘或追究刑事责任。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;blockquote&gt;
-&lt;p&gt; 考试高频点：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;记满12分&lt;strong&gt;30日内&lt;/strong&gt;不参加学习 → &lt;strong&gt;驾驶证停止使用&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;请人代罚 → &lt;strong&gt;三倍罚款（≤5万）&lt;/strong&gt;；代人受罚牟利 → &lt;strong&gt;三倍罚款（≤5万）+撤销处罚&lt;/strong&gt;；组织者 → &lt;strong&gt;五倍罚款（≤10万）&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;学法减分弄虚作假 → &lt;strong&gt;撤销减分 + 恢复记分 + 1000元以下罚款&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;代替他人参加满分教育/学法减分 → &lt;strong&gt;2000元以下罚款&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;hr /&gt;
-&lt;h2&gt;更新&lt;a href=&quot;#更新&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;修正：速记 → 7座以上载客汽车 → 超载 100%以上 → 12分&lt;/li&gt;
-&lt;li&gt;修正：速记 → 「高速/快速路」专属扣分 → 低于最低时速(&lt;strong&gt;不包括快速路&lt;/strong&gt;) → 3分&lt;/li&gt;
-&lt;li&gt;修正：笔记 6 分第 9 条的记忆口诀写为「无证驾驶」，但该条款的准确含义是驾驶证被暂扣 / 扣留期间驾驶机动车。现在修正为「被扣仍驾」&lt;/li&gt;
-&lt;li&gt;修正：超载与超员的知识混淆，现在明确区分。并补上遗漏的超载记忆链条。&lt;/li&gt;
-&lt;li&gt;补充：学法减分的条件。&lt;/li&gt;
-&lt;li&gt;补充：学法减分的条件。&lt;/li&gt;
-&lt;li&gt;补充：法律责任章节（2026-07-20）&lt;/li&gt;
-&lt;li&gt;修改：把扣分关键词 改为 口诀 (2026-07-21 09:48&lt;div&gt;&lt;/div&gt;)&lt;/li&gt;
-&lt;/ol&gt;
-&lt;div&gt;
-&lt;p&gt;保我过科目一吧 &lt;/p&gt;
-&lt;/div&gt;</content:encoded><category>category:便笺</category></item></channel></rss>
+&lt;p&gt;~~But I really want to swear—why were the questions this time so easy? There were fewer than 6 questions on points and fines, the stuff I’d memorized by heart. Ahhhhh ~ ~ ~~&lt;/p&gt;</content:encoded><category>category:碎碎念</category><category>tag:S-4</category></item></channel></rss>
